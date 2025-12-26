@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – E 4 Energy Solutions</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { margin: 0; padding: 0; font-family: sans-serif; }
+
+    /* Banner */
+.banner {
+  width: 100%;
+  height: 350px;
+  background-image: url("images/Sustainable\ Energy\ in\ Harmony.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+    /* Navbar */
+    .navbar {
+      background: #0d1117;
+      padding: 12px 0;
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff !important;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+    .navbar-brand img {
+      height: 45px;
+      width: auto;
+    }
+    .nav-link {
+      color: #ddd !important;
+      margin-left: 22px;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: #00c7ff !important;
+    }
+
+    /* Content */
+    .content {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 15px;
+    }
+
+    .services, .team {
+      margin-top: 40px;
+    }
+
+    /* Team */
+    .team-member {
+      margin-top: 25px;
+      text-align: center;
+    }
+    .team-member img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1117;
+      color: white;
+      padding: 40px 0;
+      margin-top: 50px;
+    }
+
+    .sidebar-services {
+  width: 250px; /* Sidebar width */
+  padding: 20px;
+  background: #f5f5f5;
+  font-family: outfit;
+}
+
+.sidebar-services h2 {
+  margin-bottom: 20px;
+}
+
+.service-item {
+  background:#009846;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+/* Gradually decreasing widths */
+.service-item.full {
+  width: 500%;
+}
+
+.service-item.large {
+  width: 400%;
+}
+
+.service-item.medium {
+  width: 300%;
+}
+
+.service-item.small {
+  width: 200%;
+}
+
+
+  .sidebar-services .service-item {
+  display: block;
+  transition: all 0.4s ease;
+  transform-origin: left; /* expands from left like a sidebar */
+}
+
+/* Stagger expand animation when the sidebar becomes active */
+.sidebar-services.active .service-item:nth-child(1) { transition-delay: 0s; }
+.sidebar-services.active .service-item:nth-child(2) { transition-delay: 0.1s; }
+.sidebar-services.active .service-item:nth-child(3) { transition-delay: 0.2s; }
+.sidebar-services.active .service-item:nth-child(4) { transition-delay: 0.3s; }
+.sidebar-services.active .service-item:nth-child(5) { transition-delay: 0.4s; }
+
+/* EXPANDED effect */
+.sidebar-services.active .service-item {
+  transform: scaleX(1.15);   /* widen item */
+  padding-left: 10px;        /* visual sidebar expansion */
+}
+
+/* COLLAPSED effect (normal state) */
+.sidebar-services .service-item {
+  transform: scaleX(1); 
+}
+    
+
+
+
+
+
+
+.logo-slider {
+  /* overflow: hidden; */
+  position: relative;
+  white-space: nowrap;
+}
+
+.logo-slider .slide-track {
+  display: flex;
+  gap: 40px; /* Gap between logos */
+  animation: scroll 30s linear infinite;
+  width: calc((250px + 40px) * 20); 
+}
+
+.logo-slider .slide {
+  flex: 0 0 auto;
+}
+
+.logo-slider img {
+  width: 180px;
+  height: 120px;
+  object-fit: contain;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo-light.png" alt="E4 Energy Logo">
+      
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <!-- <li class="nav-item"><a class="nav-link" href="clients.html">Clients</a></li> -->
+        <li class="nav-item"><a class="nav-link" href="event.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- SPACE BELOW NAVBAR -->
+<div style="height:75px;"></div>
+
+<!-- BANNER -->
+<div class="banner"></div>
+
+<!-- PAGE CONTENT -->
+<div class="content">
+  <h1>About E 4 Energy Solutions</h1>
+
+  <p>
+    E 4 Energy Solutions is an Energy Management Solutions company that delivers tailored energy
+    systems — from consultation and hardware to installation and maintenance. We help businesses,
+    industries and residences optimise energy usage, reduce costs and increase sustainability.
+  </p>
+
+  <p>
+    Our approach emphasises efficiency, reliability and long-term performance. With growing energy
+    needs and rising demand for sustainable solutions in India, we provide cutting-edge EMS that
+    align with national standards and modern energy goals.
+  </p>
+
+ 
+
+<div class="sidebar-services">
+  <h2 class="service-item full">Services We Offer</h2>
+  <div class="service-item full">Office & Commercial Buildings</div>
+  <div class="service-item large">Industries / Factories</div>
+  <div class="service-item medium">Energy Audit Services</div>
+  <div class="service-item small">Energy Management</div>
+</div>
+
+
+  <!-- SERVICES INFO GRID SECTION -->
+<div class="services-grid" style="background: url('images/6417745.jpg') center/cover no-repeat; padding: 60px 15px; color: #fff;">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Box 1 -->
+      <div class="col-md-6">
+        <div class="info-box p-4 rounded" style="background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.2);">
+          <div class="icon mb-3">
+            <img src="images/energy image.png" alt="Energy Icon" width="40">
+          </div>
+          <p>
+            Energy Management System solutions, including consultation, hardware, software & deployment.
+            EnMS enables an organization to utilize energy efficiently,optimizing demand & consumption.
+            EnMS is a prerequisite for ISO standard ISO50001 & Superior Energy Performance installations and organizations.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="col-md-6">
+        <div class="info-box p-4 rounded" style="background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.2);">
+          <div class="icon mb-3">
+            <img src="images/iot image.png" alt="IoT Icon" width="40">
+          </div>
+          <p>
+            IoT Products & Solutions for various measure, monitor & manage requirements including Energy Efficiency,
+            Indoor Environmental, Industrial IoT (Air Compressors, Chillers, Pumps), Critical Infrastructure (Data Centers, Airports, Water Treatment Plants) and Industrial Facilities.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="col-md-6">
+        <div class="info-box p-4 rounded" style="background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.2);">
+          <div class="icon mb-3">
+            <img src="images/etap iamge.png" alt="ETAP Icon" width="40">
+          </div>
+          <p>
+            ETAP Power System Modelling including Short Circuit, Load Flow, Protection Discrimination and Arc Flash; on the latest ETAP  is licensed version. and 
+            Our service includes consultation with recommendations and corrective actions.
+          </p>
+        </div>
+      </div>
+
+      <!-- Box 4 -->
+      <div class="col-md-6">
+        <div class="info-box p-4 rounded" style="background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.2);">
+          <div class="icon mb-3">
+            <img src="images/scada image.jpg" alt="SCADA Icon" width="40">
+          </div>
+          <p>
+            SCADA communication and protocol translation solutions for cross platform integration & seamless operation.
+            Communication between various SCADA Systems / remote devices (RTU / PLC / Transformers / IEDs) operating under different protocols with our ICx Gateway.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<br></br>
+
+<!-- OUR CLIENTS -->
+<!-- <section class="clients-section py-5" style="background:#a8e974;"> -->
+  <div class="container text-center">
+    <h2 class="mb-4">Our Clients</h2>
+
+    <div class="logo-slider">
+      <div class="slide-track">
+
+        <!-- repeat logos -->
+        <div class="slide"><img src="images/client1.png" alt=""></div>
+        <div class="slide"><img src="images/clent2.jpg" alt=""></div>
+        <div class="slide"><img src="images/client3.png" alt=""></div>
+        <div class="slide"><img src="images/clent4.png" alt=""></div>
+        <div class="slide"><img src="images/clent5.png" alt=""></div>
+        <div class="slide"><img src="images/client 6.png" alt=""></div>
+        <div class="slide"><img src="images/client 7.png" alt=""></div>
+        <div class="slide"><img src="images/client 8.png" alt=""></div>
+        <div class="slide"><img src="images/clent9.png" alt=""></div>
+        <div class="slide"><img src="images/clent11.png" alt=""></div>
+
+        <div class="slide"><img src="images/client1.png" alt=""></div>
+        <div class="slide"><img src="images/clent2.jpg" alt=""></div>
+        <div class="slide"><img src="images/client3.png" alt=""></div>
+        <div class="slide"><img src="images/clent4.png" alt=""></div>
+        <div class="slide"><img src="images/clent5.png" alt=""></div>
+        <div class="slide"><img src="images/client 6.png" alt=""></div>
+        <div class="slide"><img src="images/client 7.png" alt=""></div>
+        <div class="slide"><img src="images/client 8.png" alt=""></div>
+        <div class="slide"><img src="images/clent9.png" alt=""></div>
+        <div class="slide"><img src="images/clent11.png" alt=""></div>
+
+       
+    </div>
+
+  </div>
+<!-- </section> -->
+
+
+        <!-- continue same pattern until 20 clients -->
+        
+      </div>
+
+      
+
+    </div>
+  </div>
+</section>
+
+
+
+
+  </div>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 E 4 Energy Solutions. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - E4 Energy Solutions</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  background: #f5f9fa;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #0d1117;
+  padding: 12px 0;
+}
+.navbar-brand img {
+  height: 45px;
+}
+.nav-link {
+  color: #ddd !important;
+  margin-left: 22px;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #00c7ff !important;
+}
+
+/* CONTACT CARD */
+.contact-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+
+/* FOOTER */
+footer {
+  background: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo-light.png" alt="E4 Energy Logo">
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div style="height:80px;"></div>
+
+<!-- CONTACT SECTION -->
+<section class="container my-5">
+
+  <h2 class="text-center mb-4">Contact Us</h2>
+
+  <div class="row g-4">
+
+    <!-- CONTACT FORM -->
+    <div class="col-md-6">
+      <div class="contact-card">
+
+        <form action="https://formsubmit.co/enquiry@e4energy.in" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://www.e4energy.in/thankyou.html">
+
+          <label>Name</label>
+          <input class="form-control mb-3" type="text" name="Name" required>
+
+          <label>Email</label>
+          <input class="form-control mb-3" type="email" name="Email" required>
+
+          <label>Message</label>
+          <textarea class="form-control mb-3" name="Message" rows="6" required></textarea>
+
+          <button class="btn btn-primary w-100">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+
+    <!-- CONTACT DETAILS -->
+    <div class="col-md-6">
+      <div class="contact-card">
+
+        <h5>Address</h5>
+        <p>651, 12th Main, 2nd Stage, Yelahanka Newtown, Bangalore 560064</p>
+
+        <h5>Phone</h5>
+        <p>+91 81231 18501</p>
+
+        <h5>Email</h5>
+        <p><a href="mailto:enquiry@e4energy.in">enquiry@e4energy.in</a></p>
+
+        <h5>Google Map</h5>
+        <div class="map-container" style="width:100%; height:240px; border-radius:10px; overflow:hidden;">
+          <iframe 
+            width="100%" 
+            height="100%" 
+            frameborder="0" 
+            style="border:0" 
+            loading="lazy"
+            allowfullscreen
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.349880734285!2d77.59494387507502!3d13.022207387296921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1837e4fe26e9%3A0xeffbb86a8c52382d!2s12th%20Main%20Rd%2C%202nd%20Stage%2C%20Yelahanka%20New%20Town%2C%20Bengaluru%2C%20Karnataka%20560064!5e0!3m2!1sen!2sin!4v1707500000000">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 E4 Energy Solutions. All Rights Reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
